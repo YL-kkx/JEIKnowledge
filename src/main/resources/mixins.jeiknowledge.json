@@ -1,0 +1,28 @@
+{
+	"package": "com.ylkkx.jeiknowledge.mixin",
+	"plugin": "com.ylkkx.jeiknowledge.mixin.JeiCompatMixinPlugin",
+	"required": true,
+	"target": "@env(DEFAULT)",
+	"minVersion": "0.8.5",
+	"compatibilityLevel": "JAVA_8",
+	"mixins": [],
+	"client": [
+		"ConfigBlacklistMixin",
+		"ElementVisibilityMixin",
+		"ElementVisibilityHeiMixin",
+		"FuelRecipeLayoutMixin",
+		"IngredientBlacklistMixin",
+		"IngredientBlacklistRuntimeMixin",
+		"IngredientFilterAccessor",
+		"IngredientFilterMixin",
+		"RecipeCategoryTabMixin",
+		"RecipeGuiLogicMixin",
+		"RecipeLayoutGuardMixin",
+		"RecipeLayoutMixin",
+		"RecipeMapAccessor",
+		"RecipeRegistryAccessor",
+		"RecipeRegistryMixin",
+		"RecipeSlotLockMixin"
+	],
+	"server": []
+}
